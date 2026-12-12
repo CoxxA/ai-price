@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coxxa.github.io/ai-price/sitemap.xml
